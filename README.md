@@ -9,3 +9,4 @@ Bu proje, Bilgi Sistemleri Güvenliği dersi kapsamında Python ile geliştirilm
 
 ## Kurulum
 Terminalden `python3 main.py` komutu ile çalıştırabilirsiniz.
+# Random-Encryption-Tool
